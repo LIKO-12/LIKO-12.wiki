@@ -1,0 +1,9 @@
+site_name: LIKO-12 V0.6.0 Documentation
+repo_url: https://github.com/RamiLego4Game/LIKO-12/
+repo_name: GitHub
+site_description: The official LIKO-12 documentation.
+site_author: Rami Sabbagh (RamiLego4Game)
+theme: readthedocs
+docs_dir: 'docs'
+extra:
+ version: 'DEV'
