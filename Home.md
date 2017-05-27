@@ -1,3 +1,5 @@
+RAM Layout:
+```
     Layout (96 KB)
     --------------
     0x0000 Meta Data (736 Bytes)
@@ -47,3 +49,4 @@
     6. Compatibilty Mode.
     7. Write Protection.
     8. Licensed Under CC0.
+```
