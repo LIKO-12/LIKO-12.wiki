@@ -20,13 +20,13 @@ When the volume is set to a new value the LSynth chip will interpolate the volum
 Turns on the chip, allowing it to initialize everything that it needs to before synthesizing.
 
 **Change channel's frequency**<br>
-Sets how many times per second the period on a specific channel's current waveform is completed.
+Sets how many times per second the period on a specific channel is completed.
 
 **Change channel's volume**<br>
 Sets the volume of a channel. All samples synthesized by this channel will be multiplied by this number.
 
 **Change channel's waveform**<br>
-Sets the index of an algorithm the specified channel will use for synthesising samples.
+Sets the index of an algorithm the specified channel will use for synthesizing samples.
 
 **Set channel's custom waveform**<br>
 Sets the form of the specified channel's custom waveform. Format is a table of 16 values between -1 and 1.
