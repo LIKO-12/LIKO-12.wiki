@@ -3,7 +3,7 @@
 ## Behavior:
 The LSynth chip will have four channels. Each channel has a floating point number that loops from 0 to 1, representing the period of the sound playing. This number advances by frequency/timestep allowing generated waves to be contiguous over different pitches and waveforms.
 
-When the volume is set to a new value the LSynth chip will interpolate the volumes over the course of a time specified by the chip. (A few dozen milliseconds should do it.) This is done to prevent pops caused by abrupt volume changes.
+When the volume is set to a new value the LSynth chip will interpolate the volumes over the course of a time specified by the chip. (2 milliseconds.) This is done to prevent pops caused by abrupt volume changes.
 
 ## Each channel can synthesize:
 0 Sine<br>
