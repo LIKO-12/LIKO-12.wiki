@@ -17,6 +17,8 @@ This job builds LIKO-12's snap for ubuntu
 ## Package AppImage
 This job builds LIKO-12's .AppImage for Linux
 
+## Package Android
+
 ## Package OS X
 This job builds LIKO-12 for OS X, believing that it works
 
