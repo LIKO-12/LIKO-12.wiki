@@ -1,6 +1,14 @@
-Welcome to the developer's LIKO-12 wiki.
+Welcome to LIKO-12's wiki.
 
-This wiki contains information for people developing LIKO-12, and not for end-users.
+This wiki is here for editing by any user.
+
+And might be used as a base for a proper documentation website.
+
+Please don't hesitate to make any contribution to it.
+
+No specific guidelines are forced for now, but please don't delete any documentation without discussing it on discord.
+
+~~This wiki contains information for people developing LIKO-12, and not for end-users.~~
 
 ## Support / more resources
 
