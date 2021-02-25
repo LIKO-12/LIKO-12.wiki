@@ -2,8 +2,6 @@
 
 Allows the creation of video memory effects.
 
-Allows the creation of video memory effects.
-
 ## Memory Table:
 
 ```
@@ -15,14 +13,12 @@ Allows the creation of video memory effects.
 
 ## Methods:
 
-### RAM.memcpy
-
-Copies data in RAM.
+### memcpy
 
 Copies data from one location to another in video memory.
 
 ```lua
-RAM.memcpy(from_address, to_address, length)
+memcpy(from_address, to_address, length)
 ```
 
 #### Arguments:
@@ -33,14 +29,12 @@ RAM.memcpy(from_address, to_address, length)
 
 ---
 
-### RAM.memget
-
-Gets data from RAM.
+### memget
 
 Returns a string of data from video memory.
 
 ```lua
-data = RAM.memget(address, length)
+data = memget(address, length)
 ```
 
 #### Arguments:
@@ -54,14 +48,12 @@ data = RAM.memget(address, length)
 
 ---
 
-### RAM.memset
-
-Sets data to RAM.
+### memset
 
 Writes a string of data to video memory.
 
 ```lua
-RAM.memset(address, data)
+memset(address, data)
 ```
 
 #### Arguments:
@@ -71,14 +63,12 @@ RAM.memset(address, data)
 
 ---
 
-### RAM.peek
-
-Peeks a byte section in RAM.
+### peek
 
 Peeks (reads) a byte section in video memory.
 
 ```lua
-value = RAM.peek(address)
+value = peek(address)
 ```
 
 #### Arguments:
@@ -91,16 +81,14 @@ value = RAM.peek(address)
 
 ---
 
-### RAM.peek4
-
-Peeks a half byte section in RAM.
+### peek4
 
 Peeks (reads) a half byte section in video memory.
 
 > The address is for the specific half byte.
 
 ```lua
-value = RAM.peek4(address)
+value = peek4(address)
 ```
 
 #### Arguments:
@@ -113,14 +101,12 @@ value = RAM.peek4(address)
 
 ---
 
-### RAM.poke
-
-Pokes a byte section in RAM.
+### poke
 
 Pokes (writes) to a byte section in video memory.
 
 ```lua
-RAM.poke(address, value)
+poke(address, value)
 ```
 
 #### Arguments:
@@ -130,16 +116,14 @@ RAM.poke(address, value)
 
 ---
 
-### RAM.poke4
-
-Pokes a half byte section in RAM.
+### poke4
 
 Pokes (writes) to a half byte section in video memory.
 
 > The address is for the specific half byte.
 
 ```lua
-RAM.poke4(address, value)
+poke4(address, value)
 ```
 
 #### Arguments:

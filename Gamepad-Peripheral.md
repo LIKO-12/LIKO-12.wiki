@@ -4,46 +4,6 @@ Handles the input of the gamepads.
 
 ## Methods:
 
-### Gamepad._CancelMapping
-
-Erases mapping state.
-
-```lua
-Gamepad._CancelMapping()
-```
-
----
-
-### Gamepad._GetGUID
-
-Sets mapping state to GUID.
-
-```lua
-Gamepad._GetGUID()
-```
-
----
-
-### Gamepad._MapButton
-
-Sets mapping state to MapButton.
-
-```lua
-Gamepad._MapButton()
-```
-
----
-
-### Gamepad._SaveMap
-
-Saves mapping to 'Miscellaneous/GamepadMapping.txt'.
-
-```lua
-Gamepad._SaveMap()
-```
-
----
-
 ## Events:
 
 ### `gamepadaxis`

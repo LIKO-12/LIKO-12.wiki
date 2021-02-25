@@ -4,16 +4,14 @@ This peripheral is responsible for handling keyboard input.
 
 ## Methods:
 
-### Keyboard.isKDown
-
-Checks whether a certain key is down.
+### isKDown
 
 Checks whether a certain key is down.
 
 Check [Enums/KeyConstants](/Documentation/Enums/KeyConstants.md).
 
 ```lua
-down = Keyboard.isKDown(key, ...)
+down = isKDown(key, ...)
 ```
 
 #### Arguments:
@@ -27,9 +25,7 @@ down = Keyboard.isKDown(key, ...)
 
 ---
 
-### Keyboard.keyrepeat
-
-Enables or disables key repeat.
+### keyrepeat
 
 Enables or disables key repeat. It is disabled by default.
 
@@ -42,7 +38,7 @@ The interval between repeats depends on the user's system settings.
 ##### 1. Disable/Enable key repeat:
 
 ```lua
-Keyboard.keyrepeat(state)
+keyrepeat(state)
 ```
 
 ###### Arguments:
@@ -52,7 +48,7 @@ Keyboard.keyrepeat(state)
 ##### 2. Get the current key repeat state:
 
 ```lua
-state = Keyboard.keyrepeat()
+state = keyrepeat()
 ```
 
 ###### Returns:
@@ -60,9 +56,7 @@ state = Keyboard.keyrepeat()
 
 ---
 
-### Keyboard.keytoscancode
-
-Gets the hardware scancode corresponding to the given key.
+### keytoscancode
 
 Gets the hardware scancode corresponding to the given key.
 
@@ -73,7 +67,7 @@ Scancodes are useful for creating default controls that have the same physical l
 Check [Enums/Scancodes](/Documentation/Enums/Scancodes.md) and [Enums/KeyConstants](/Documentation/Enums/KeyConstants.md).
 
 ```lua
-scancode = Keyboard.keytoscancode(key)
+scancode = keytoscancode(key)
 ```
 
 #### Arguments:
@@ -86,9 +80,7 @@ scancode = Keyboard.keytoscancode(key)
 
 ---
 
-### Keyboard.scancodetokey
-
-Gets the key corresponding to the given hardware scancode.
+### scancodetokey
 
 Gets the key corresponding to the given hardware scancode.
 
@@ -99,7 +91,7 @@ Scancodes are useful for creating default controls that have the same physical l
 Check [Enums/Scancodes](/Documentation/Enums/Scancodes.md) and [Enums/KeyConstants](/Documentation/Enums/KeyConstants.md).
 
 ```lua
-key = Keyboard.scancodetokey(scancode)
+key = scancodetokey(scancode)
 ```
 
 #### Arguments:
@@ -112,7 +104,7 @@ key = Keyboard.scancodetokey(scancode)
 
 ---
 
-### Keyboard.textinput
+### textinput
 
 Enables the text input, and shows the onscreen keyboard for the mobile users.
 
@@ -121,7 +113,7 @@ Enables the text input, and shows the onscreen keyboard for the mobile users.
 ##### 1. Disable/Enable textinput:
 
 ```lua
-Keyboard.textinput(state)
+textinput(state)
 ```
 
 ###### Arguments:
@@ -131,7 +123,7 @@ Keyboard.textinput(state)
 ##### 2. Get the current textinput state:
 
 ```lua
-state = Keyboard.textinput()
+state = textinput()
 ```
 
 ###### Returns:

@@ -4,24 +4,7 @@ It's the strongest peripheral in LIKO-12, it's responsible for creating the wind
 
 ## Methods:
 
-### GPU._systemMessage
-
-Shows a system message: A single line message at the bottom of the screen.
-
-```lua
-GPU._systemMessage(msg, [time], [tColor], [bgColor])
-```
-
-#### Arguments:
-
-- **msg (string):** The message to show.
-- **time (number) (Default: `1`):** How long the message to be shown, (in seconds).
-- **tColor (number) (Default: `4`):** The color of the text (0-15).
-- **bgColor (number) (Default: `9`):** The color of the background (0-15).
-
----
-
-### GPU.cam
+### cam
 
 Transforms the drawing operations.
 
@@ -34,7 +17,7 @@ Transforms the drawing operations.
 Shifts all drawing operations.
 
 ```lua
-GPU.cam("translate", x, y)
+cam("translate", x, y)
 ```
 
 ###### Arguments:
@@ -48,7 +31,7 @@ GPU.cam("translate", x, y)
 Scales all the drawing operations.
 
 ```lua
-GPU.cam("scale", sx, sy)
+cam("scale", sx, sy)
 ```
 
 ###### Arguments:
@@ -60,7 +43,7 @@ GPU.cam("scale", sx, sy)
 ##### 3. Rotate drawing operations:
 
 ```lua
-GPU.cam("rotate", a)
+cam("rotate", a)
 ```
 
 ###### Arguments:
@@ -71,7 +54,7 @@ GPU.cam("rotate", a)
 ##### 4. Shear drawing operations:
 
 ```lua
-GPU.cam("shear", x, y)
+cam("shear", x, y)
 ```
 
 ###### Arguments:
@@ -85,19 +68,19 @@ GPU.cam("shear", x, y)
 Resets all the tranformations done back to their original state.
 
 ```lua
-GPU.cam()
+cam()
 ```
 
 ---
 
-### GPU.circle
+### circle
 
 Draws a circle on the screen.
 
 > The arguments can be passed in a table.
 
 ```lua
-GPU.circle(x, y, r, l, c, seg)
+circle(x, y, r, l, c, seg)
 ```
 
 #### Arguments:
@@ -111,12 +94,12 @@ GPU.circle(x, y, r, l, c, seg)
 
 ---
 
-### GPU.clear
+### clear
 
 Clears the screen and fills it with a specific color, useful when clearing the screen for a new frame.
 
 ```lua
-GPU.clear([id])
+clear([id])
 ```
 
 #### Arguments:
@@ -125,17 +108,17 @@ GPU.clear([id])
 
 ---
 
-### GPU.clearMatrixStack
+### clearMatrixStack
 
 Clears the matrix stack (By calling `popMatrix()`).
 
 ```lua
-GPU.clearMatrixStack()
+clearMatrixStack()
 ```
 
 ---
 
-### GPU.clip
+### clip
 
 Sets the region that the GPU can draw on.
 
@@ -144,7 +127,7 @@ Sets the region that the GPU can draw on.
 ##### 1. Enable clipping:
 
 ```lua
-GPU.clip(x, y, w, h)
+clip(x, y, w, h)
 ```
 
 ###### Arguments:
@@ -157,14 +140,12 @@ GPU.clip(x, y, w, h)
 ##### 2. Disable clipping:
 
 ```lua
-GPU.clip()
+clip()
 ```
 
 ---
 
-### GPU.color
-
-Set's the current active color.
+### color
 
 Set's the current active color.
 
@@ -177,7 +158,7 @@ Set's the current active color.
 ##### 1. Set the current active color:
 
 ```lua
-GPU.color(id)
+color(id)
 ```
 
 ###### Arguments:
@@ -187,7 +168,7 @@ GPU.color(id)
 ##### 2. Get the current active color:
 
 ```lua
-id = GPU.color()
+id = color()
 ```
 
 ###### Returns:
@@ -195,7 +176,7 @@ id = GPU.color()
 
 ---
 
-### GPU.colorPalette
+### colorPalette
 
 Allows you to read and modify the real RGBA values of a color in the palette.
 
@@ -204,7 +185,7 @@ Allows you to read and modify the real RGBA values of a color in the palette.
 ##### 1. Read the RGB values of a color:
 
 ```lua
-r, g, b = GPU.colorPalette(id)
+r, g, b = colorPalette(id)
 ```
 
 ###### Arguments:
@@ -217,7 +198,7 @@ r, g, b = GPU.colorPalette(id)
 ##### 2. Set the RGB values of a color:
 
 ```lua
-GPU.colorPalette(id, r, g, b)
+colorPalette(id, r, g, b)
 ```
 
 ###### Arguments:
@@ -230,12 +211,12 @@ GPU.colorPalette(id, r, g, b)
 ##### 3. Reset the palette colors to their defaults (PICO-8 Palette):
 
 ```lua
-GPU.colorPalette()
+colorPalette()
 ```
 
 ---
 
-### GPU.cursor
+### cursor
 
 Sets the current active mouse cursor, or creates a new one.
 
@@ -244,7 +225,7 @@ Sets the current active mouse cursor, or creates a new one.
 ##### 1. Set the current mouse cursor:
 
 ```lua
-GPU.cursor(name, [grap])
+cursor(name, [grap])
 ```
 
 ###### Arguments:
@@ -255,7 +236,7 @@ GPU.cursor(name, [grap])
 ##### 2. Get the current mouse cursor:
 
 ```lua
-current = GPU.cursor()
+current = cursor()
 ```
 
 ###### Returns:
@@ -264,7 +245,7 @@ current = GPU.cursor()
 ##### 3. Create a new cursor:
 
 ```lua
-GPU.cursor(imgdata, [name], [hx], [hy])
+cursor(imgdata, [name], [hx], [hy])
 ```
 
 ###### Arguments:
@@ -276,14 +257,14 @@ GPU.cursor(imgdata, [name], [hx], [hy])
 
 ---
 
-### GPU.ellipse
+### ellipse
 
 Draws an ellipse on the screen.
 
 > The arguments can be passed in a table
 
 ```lua
-GPU.ellipse(x, y, rx, ry, [l], r, seg)
+ellipse(x, y, rx, ry, [l], r, seg)
 ```
 
 #### Arguments:
@@ -298,32 +279,32 @@ GPU.ellipse(x, y, rx, ry, [l], r, seg)
 
 ---
 
-### GPU.endGifRecording
+### endGifRecording
 
 End LIKO-12 screen Gif recording by code.
 
 ```lua
-GPU.endGifRecording()
+endGifRecording()
 ```
 
 ---
 
-### GPU.flip
+### flip
 
 Waits till the screen is applied and shown to the user, helpful when doing some loading operations.
 
 ```lua
-GPU.flip()
+flip()
 ```
 
 ---
 
-### GPU.fontHeight
+### fontHeight
 
 Returns height of the font character in pixels.
 
 ```lua
-height = GPU.fontHeight()
+height = fontHeight()
 ```
 
 #### Returns:
@@ -332,12 +313,12 @@ height = GPU.fontHeight()
 
 ---
 
-### GPU.fontSize
+### fontSize
 
 Returns size of the font character in pixels.
 
 ```lua
-height, width = GPU.fontSize()
+height, width = fontSize()
 ```
 
 #### Returns:
@@ -347,12 +328,12 @@ height, width = GPU.fontSize()
 
 ---
 
-### GPU.fontWidth
+### fontWidth
 
 Returns width of the font character in pixels.
 
 ```lua
-width = GPU.fontWidth()
+width = fontWidth()
 ```
 
 #### Returns:
@@ -361,12 +342,12 @@ width = GPU.fontWidth()
 
 ---
 
-### GPU.getLabelImage
+### getLabelImage
 
 Returns the imagedata object of LabelImage, which can be capture by pressing F6, It will automatically update to the latest capture.
 
 ```lua
-limg = GPU.getLabelImage()
+limg = getLabelImage()
 ```
 
 #### Returns:
@@ -375,12 +356,12 @@ limg = GPU.getLabelImage()
 
 ---
 
-### GPU.getMPos
+### getMPos
 
 Gets position of the mouse.
 
 ```lua
-mx, my = GPU.getMPos()
+mx, my = getMPos()
 ```
 
 #### Returns:
@@ -390,12 +371,12 @@ mx, my = GPU.getMPos()
 
 ---
 
-### GPU.image
+### image
 
 Creats a new image that can be used for drawing.
 
 ```lua
-img = GPU.image(data)
+img = image(data)
 ```
 
 #### Arguments:
@@ -408,14 +389,14 @@ img = GPU.image(data)
 
 ---
 
-### GPU.imagedata
+### imagedata
 
 Creates a new imagedata object, which can be used for images processing (Set pixels, Get Pixels, encode, export, etc...).
 
 > All transparent pixels and all colors that are not from the palette will be loaded as black!
 
 ```lua
-imgdata = GPU.imagedata(data)
+imgdata = imagedata(data)
 ```
 
 #### Arguments:
@@ -428,12 +409,12 @@ imgdata = GPU.imagedata(data)
 
 ---
 
-### GPU.isGifRecording
+### isGifRecording
 
 Tells if the GPU is recording the screen or not.
 
 ```lua
-recording = GPU.isGifRecording()
+recording = isGifRecording()
 ```
 
 #### Returns:
@@ -442,12 +423,12 @@ recording = GPU.isGifRecording()
 
 ---
 
-### GPU.isMDown
+### isMDown
 
 Checks if a mouse button is down.
 
 ```lua
-bool = GPU.isMDown(button)
+bool = isMDown(button)
 ```
 
 #### Arguments:
@@ -460,12 +441,12 @@ bool = GPU.isMDown(button)
 
 ---
 
-### GPU.line
+### line
 
 Draws line(s) on the screen.
 
 ```lua
-GPU.line(x1, y1, x2, y2, ..., color)
+line(x1, y1, x2, y2, ..., color)
 ```
 
 #### Arguments:
@@ -479,7 +460,7 @@ GPU.line(x1, y1, x2, y2, ..., color)
 
 ---
 
-### GPU.pal
+### pal
 
 Maps a color in the palette to another color.
 
@@ -490,7 +471,7 @@ Maps a color in the palette to another color.
 ##### 1. Reset the whole palette.
 
 ```lua
-GPU.pal(A, B, palette)
+pal(A, B, palette)
 ```
 
 ###### Arguments:
@@ -502,7 +483,7 @@ GPU.pal(A, B, palette)
 ##### 2. Reset a specific color to it's default.
 
 ```lua
-GPU.pal(color, false, p)
+pal(color, false, p)
 ```
 
 ###### Arguments:
@@ -513,7 +494,7 @@ GPU.pal(color, false, p)
 
 ---
 
-### GPU.palt
+### palt
 
 Makes a specific color transparent or not, by default the color 0 is transparent.
 
@@ -524,7 +505,7 @@ Makes a specific color transparent or not, by default the color 0 is transparent
 ##### 1.  Make a specific color transparent or not.
 
 ```lua
-GPU.palt(color, [transparent])
+palt(color, [transparent])
 ```
 
 ###### Arguments:
@@ -535,27 +516,27 @@ GPU.palt(color, [transparent])
 ##### 2. Reset the colors to it's default.
 
 ```lua
-GPU.palt()
+palt()
 ```
 
 ---
 
-### GPU.pauseGifRecording
+### pauseGifRecording
 
 Pause LIKO-12 screen Gif recording by code.
 
 ```lua
-GPU.pauseGifRecording()
+pauseGifRecording()
 ```
 
 ---
 
-### GPU.point
+### point
 
 Draws point(s) on the screen.
 
 ```lua
-GPU.point(x, y, ..., color)
+point(x, y, ..., color)
 ```
 
 #### Arguments:
@@ -567,12 +548,12 @@ GPU.point(x, y, ..., color)
 
 ---
 
-### GPU.polygon
+### polygon
 
 Draws a polygon on the screen.
 
 ```lua
-GPU.polygon(x1, y1, x2, y2, x3, y3, ..., color)
+polygon(x1, y1, x2, y2, x3, y3, ..., color)
 ```
 
 #### Arguments:
@@ -588,37 +569,37 @@ GPU.polygon(x1, y1, x2, y2, x3, y3, ..., color)
 
 ---
 
-### GPU.popColor
+### popColor
 
 Pops the last active color from the ColorStack.
 
 ```lua
-GPU.popColor()
+popColor()
 ```
 
 ---
 
-### GPU.popMatrix
+### popMatrix
 
 Pops the last cam transformations from the MatrixStack.
 
 ```lua
-GPU.popMatrix()
+popMatrix()
 ```
 
 ---
 
-### GPU.popPalette
+### popPalette
 
 Pop the last color mapping and transparent colors list from the palettes stack.
 
 ```lua
-GPU.popPalette()
+popPalette()
 ```
 
 ---
 
-### GPU.print
+### print
 
 Prints text to the screen, uses the current active color.
 
@@ -627,7 +608,7 @@ Prints text to the screen, uses the current active color.
 ##### 1. Print at a specific position on the screen with wrapping mode
 
 ```lua
-GPU.print(text, x, y, limit, [align], [r], [sx], [sy], [ox], [oy], [kx], [ky])
+print(text, x, y, limit, [align], [r], [sx], [sy], [ox], [oy], [kx], [ky])
 ```
 
 ###### Arguments:
@@ -648,7 +629,7 @@ GPU.print(text, x, y, limit, [align], [r], [sx], [sy], [ox], [oy], [kx], [ky])
 ##### 2. Print at a specific position on the screen without wrapping.
 
 ```lua
-GPU.print(text, x, y, false, false, [r], [sx], [sy], [ox], [oy], [kx], [ky])
+print(text, x, y, false, false, [r], [sx], [sy], [ox], [oy], [kx], [ky])
 ```
 
 ###### Arguments:
@@ -669,7 +650,7 @@ GPU.print(text, x, y, false, false, [r], [sx], [sy], [ox], [oy], [kx], [ky])
 ##### 3. Print in terminal grid way.
 
 ```lua
-GPU.print(text)
+print(text)
 ```
 
 ###### Arguments:
@@ -679,7 +660,7 @@ GPU.print(text)
 ##### 4. Print in terminal grid without auto newline.
 
 ```lua
-GPU.print(text, false)
+print(text, false)
 ```
 
 ###### Arguments:
@@ -690,7 +671,7 @@ GPU.print(text, false)
 ##### 5. Print in terminal grid directly without wrapping nor new line.
 
 ```lua
-GPU.print(text, false, true)
+print(text, false, true)
 ```
 
 ###### Arguments:
@@ -701,7 +682,7 @@ GPU.print(text, false, true)
 
 ---
 
-### GPU.printBackspace
+### printBackspace
 
 Deletes the last printed character via the 3rd and 4th variants of `print()`, and it updates the cursor position.
 
@@ -710,7 +691,7 @@ Deletes the last printed character via the 3rd and 4th variants of `print()`, an
 ##### 1. Delete the last character:
 
 ```lua
-GPU.printBackspace(c)
+printBackspace(c)
 ```
 
 ###### Arguments:
@@ -720,7 +701,7 @@ GPU.printBackspace(c)
 ##### 2. Delete the last character without doing a carriage return if needed:
 
 ```lua
-GPU.printBackspace(c, true)
+printBackspace(c, true)
 ```
 
 ###### Arguments:
@@ -730,7 +711,7 @@ GPU.printBackspace(c, true)
 
 ---
 
-### GPU.printCursor
+### printCursor
 
 Changes the print cursor position used by `print()` in the grid variant.
 
@@ -741,7 +722,7 @@ Changes the print cursor position used by `print()` in the grid variant.
 ##### 1. Set cursor position:
 
 ```lua
-GPU.printCursor(x, y, bgcolor)
+printCursor(x, y, bgcolor)
 ```
 
 ###### Arguments:
@@ -753,7 +734,7 @@ GPU.printCursor(x, y, bgcolor)
 ##### 2. Get cursor position
 
 ```lua
-x, y, bgcolor = GPU.printCursor()
+x, y, bgcolor = printCursor()
 ```
 
 ###### Returns:
@@ -761,46 +742,44 @@ x, y, bgcolor = GPU.printCursor()
 
 ---
 
-### GPU.pushColor
+### pushColor
 
 Pushes the current active color to the ColorStack.
 
 ```lua
-GPU.pushColor()
+pushColor()
 ```
 
 ---
 
-### GPU.pushMatrix
+### pushMatrix
 
 Pushes the current active camera transformations to the MatrixStack.
 
 ```lua
-GPU.pushMatrix()
+pushMatrix()
 ```
 
 ---
 
-### GPU.pushPalette
+### pushPalette
 
 Pushes the current color mapping and transparent colors list to the palettes stack.
 
 ```lua
-GPU.pushPalette()
+pushPalette()
 ```
 
 ---
 
-### GPU.quad
-
-Creates a new quad.
+### quad
 
 Creates a new quad.
 
 Quads can be used to select a part of an image to draw. In this way, one large images atlas (sheet) can be loaded, and then split up into sub-images.
 
 ```lua
-q = GPU.quad(x, y, w, h, sw, sh)
+q = quad(x, y, w, h, sw, sh)
 ```
 
 #### Arguments:
@@ -818,14 +797,14 @@ q = GPU.quad(x, y, w, h, sw, sh)
 
 ---
 
-### GPU.rect
+### rect
 
 Draws a rectangle on the screen.
 
 > The arguments can be passed in a table
 
 ```lua
-GPU.rect(x, y, w, h, [l], c)
+rect(x, y, w, h, [l], c)
 ```
 
 #### Arguments:
@@ -839,12 +818,12 @@ GPU.rect(x, y, w, h, [l], c)
 
 ---
 
-### GPU.screenHeight
+### screenHeight
 
 Returns the height of the screen.
 
 ```lua
-h = GPU.screenHeight()
+h = screenHeight()
 ```
 
 #### Returns:
@@ -853,12 +832,12 @@ h = GPU.screenHeight()
 
 ---
 
-### GPU.screenSize
+### screenSize
 
 Returns the dimensions of the screen.
 
 ```lua
-w, h = GPU.screenSize()
+w, h = screenSize()
 ```
 
 #### Returns:
@@ -868,12 +847,12 @@ w, h = GPU.screenSize()
 
 ---
 
-### GPU.screenWidth
+### screenWidth
 
 Returns the width of the screen.
 
 ```lua
-w = GPU.screenWidth()
+w = screenWidth()
 ```
 
 #### Returns:
@@ -882,12 +861,12 @@ w = GPU.screenWidth()
 
 ---
 
-### GPU.screenshot
+### screenshot
 
 Takes a screenshot of the canvas (without the cursor), and returns its imagedata.
 
 ```lua
-imgdata = GPU.screenshot([x], [y], w, h)
+imgdata = screenshot([x], [y], w, h)
 ```
 
 #### Arguments:
@@ -903,24 +882,24 @@ imgdata = GPU.screenshot([x], [y], w, h)
 
 ---
 
-### GPU.startGifRecording
+### startGifRecording
 
 Start LIKO-12 screen Gif recording by code.
 
 ```lua
-GPU.startGifRecording()
+startGifRecording()
 ```
 
 ---
 
-### GPU.termHeight
+### termHeight
 
 Returns height of the terminal in characters.
 
 > Custom fonts can change the output values, don't assume anything.
 
 ```lua
-h = GPU.termHeight()
+h = termHeight()
 ```
 
 #### Returns:
@@ -929,14 +908,14 @@ h = GPU.termHeight()
 
 ---
 
-### GPU.termSize
+### termSize
 
 Returns size of the terminal in characters.
 
 > Custom fonts can change the output values, don't assume anything.
 
 ```lua
-w, h = GPU.termSize()
+w, h = termSize()
 ```
 
 #### Returns:
@@ -946,14 +925,14 @@ w, h = GPU.termSize()
 
 ---
 
-### GPU.termWidth
+### termWidth
 
 Returns width of the terminal in characters.
 
 > Custom fonts can change the output values, don't assume anything.
 
 ```lua
-w = GPU.termWidth()
+w = termWidth()
 ```
 
 #### Returns:
@@ -962,14 +941,14 @@ w = GPU.termWidth()
 
 ---
 
-### GPU.triangle
+### triangle
 
 Draws a triangle on the screen.
 
 > The arguments can be passed in a table
 
 ```lua
-GPU.triangle(x1, y1, x2, y2, x3, y3, [l], c)
+triangle(x1, y1, x2, y2, x3, y3, [l], c)
 ```
 
 #### Arguments:
@@ -985,16 +964,14 @@ GPU.triangle(x1, y1, x2, y2, x3, y3, [l], c)
 
 ---
 
-### GPU.wrapText
-
-Gets formatting information for text, given a wrap limit.
+### wrapText
 
 Gets formatting information for text, given a wrap limit.
 
 This function accounts for newlines correctly (i.e. '\n').
 
 ```lua
-width, wrappedText = GPU.wrapText(text, wraplimit)
+width, wrappedText = wrapText(text, wraplimit)
 ```
 
 #### Arguments:

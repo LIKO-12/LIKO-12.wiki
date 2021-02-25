@@ -4,27 +4,27 @@ This peripheral contains most of miscellaneous functions that LIKO-12 would use.
 
 ## Methods:
 
-### CPU.clearClipboard
+### clearClipboard
 
 Clears the clipboard content.
 
 ```lua
-CPU.clearClipboard()
+clearClipboard()
 ```
 
 ---
 
-### CPU.clearEStack
+### clearEStack
 
 Clears the events stack.
 
 ```lua
-CPU.clearEStack()
+clearEStack()
 ```
 
 ---
 
-### CPU.clipboard
+### clipboard
 
 Read or write to/from the clipboard.
 
@@ -33,7 +33,7 @@ Read or write to/from the clipboard.
 ##### 1. Read the clipboard content:
 
 ```lua
-content = CPU.clipboard()
+content = clipboard()
 ```
 
 ###### Returns:
@@ -42,7 +42,7 @@ content = CPU.clipboard()
 ##### 2. Set the clipboard content:
 
 ```lua
-CPU.clipboard(content)
+clipboard(content)
 ```
 
 ###### Arguments:
@@ -51,12 +51,12 @@ CPU.clipboard(content)
 
 ---
 
-### CPU.cprint
+### cprint
 
 Print into the developer terminal, that can be shown by running LIKO-12 from terminal.
 
 ```lua
-CPU.cprint(text, [...])
+cprint(text, [...])
 ```
 
 #### Arguments:
@@ -66,12 +66,12 @@ CPU.cprint(text, [...])
 
 ---
 
-### CPU.getFPS
+### getFPS
 
 Returns the current frame per second count.
 
 ```lua
-fps = CPU.getFPS()
+fps = getFPS()
 ```
 
 #### Returns:
@@ -80,12 +80,12 @@ fps = CPU.getFPS()
 
 ---
 
-### CPU.getHostOS
+### getHostOS
 
 Returns the operating system that's LIKO-12 is running on.
 
 ```lua
-os = CPU.getHostOS()
+os = getHostOS()
 ```
 
 #### Returns:
@@ -94,12 +94,12 @@ os = CPU.getHostOS()
 
 ---
 
-### CPU.getSaveDirectory
+### getSaveDirectory
 
 Returns LIKO-12 save directory (the appdata directory) in the HOST filesystem.
 
 ```lua
-dir = CPU.getSaveDirectory()
+dir = getSaveDirectory()
 ```
 
 #### Returns:
@@ -108,12 +108,12 @@ dir = CPU.getSaveDirectory()
 
 ---
 
-### CPU.isMobile
+### isMobile
 
 Returns true if LIKO-12 is running on a mobile device (Android or iOS).
 
 ```lua
-mobile = CPU.isMobile()
+mobile = isMobile()
 ```
 
 #### Returns:
@@ -122,16 +122,14 @@ mobile = CPU.isMobile()
 
 ---
 
-### CPU.openAppdata
-
-Opens a specific directory inside the LIKO-12 appdata folder using the HOST file explorer.
+### openAppdata
 
 Opens a specific directory inside the LIKO-12 appdata folder using the HOST file explorer.
 
 In order to show a folder inside the virtual drives open `/drives/[driveName]/...`.
 
 ```lua
-CPU.openAppdata(dir)
+openAppdata(dir)
 ```
 
 #### Arguments:
@@ -140,16 +138,14 @@ CPU.openAppdata(dir)
 
 ---
 
-### CPU.pullEvent
-
-Pulls an event from the events stack.
+### pullEvent
 
 This function is used internally by DiskOS to run the default event loop, which calls the callback functions that start by `_` like `_update` and `_mousepressed`, etc..
 
 Events in LIKO-12 may be pulled directly, or pulled from a stack if there are already, the stack may fill up when CPU `sleep()` or GPU `flip()` are called.
 
 ```lua
-event, a, b, c, d, e, f = CPU.pullEvent()
+event, a, b, c, d, e, f = pullEvent()
 ```
 
 #### Returns:
@@ -164,12 +160,12 @@ event, a, b, c, d, e, f = CPU.pullEvent()
 
 ---
 
-### CPU.rawPullEvent
+### rawPullEvent
 
 Pulls a new event directly, returns it and stores it in the events stack, used by DiskOS to handle the `escape` key.
 
 ```lua
-event, a, b, c, d, e, f = CPU.rawPullEvent()
+event, a, b, c, d, e, f = rawPullEvent()
 ```
 
 #### Returns:
@@ -184,7 +180,7 @@ event, a, b, c, d, e, f = CPU.rawPullEvent()
 
 ---
 
-### CPU.reboot
+### reboot
 
 Reboot LIKO-12.
 
@@ -195,7 +191,7 @@ Reboot LIKO-12.
 Soft reboots LIKO-12 by doing an internal trick to reload the BIOS and bootup again, will leave some garbage that will be cleaned automatically by the Lua garbage collector.
 
 ```lua
-CPU.reboot()
+reboot()
 ```
 
 ##### 2. Hard Reboot:
@@ -203,7 +199,7 @@ CPU.reboot()
 Hard reboots LIKO-12 by reinitializing the LÖVE engine, will clear the whole Lua state, and re-create the window.
 
 ```lua
-CPU.reboot(true)
+reboot(true)
 ```
 
 ###### Arguments:
@@ -212,22 +208,22 @@ CPU.reboot(true)
 
 ---
 
-### CPU.shutdown
+### shutdown
 
 Shutdown/exit LIKO-12.
 
 ```lua
-CPU.shutdown()
+shutdown()
 ```
 
 ---
 
-### CPU.sleep
+### sleep
 
 Sleeps (pauses) the current execution for specific amount of seconds.
 
 ```lua
-CPU.sleep(time)
+sleep(time)
 ```
 
 #### Arguments:
@@ -236,12 +232,12 @@ CPU.sleep(time)
 
 ---
 
-### CPU.triggerEvent
+### triggerEvent
 
 Add a new event to the events stack.
 
 ```lua
-CPU.triggerEvent(event, [a], [b], [c], [d], [e], [f])
+triggerEvent(event, [a], [b], [c], [d], [e], [f])
 ```
 
 #### Arguments:
