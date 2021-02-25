@@ -269,7 +269,7 @@ GPU.cursor(imgdata, [name], [hx], [hy])
 
 ###### Arguments:
 
-- **imgdata (Peripherals,GPU,objects,imageData):** The imagedata of the cursor.
+- **imgdata ([[GPU/imageData|GPU.imageData-Object]]):** The imagedata of the cursor.
 - **name (string) (Default: `"default"`):** The name of the cursor.
 - **hx (number) (Default: `0`):** The X coord of the cursor hot position.
 - **hy (number) (Default: `0`):** The Y coord of the cursor hot position.
@@ -371,7 +371,7 @@ limg = GPU.getLabelImage()
 
 #### Returns:
 
-- **limg (Peripherals,GPU,objects,imageData):** The imagedata object of the label.
+- **limg ([[GPU/imageData|GPU.imageData-Object]]):** The imagedata object of the label.
 
 ---
 
@@ -404,7 +404,7 @@ img = GPU.image(data)
 
 #### Returns:
 
-- **img (Peripherals,GPU,objects,image):** The created image object.
+- **img ([[GPU/image|GPU.image-Object]]):** The created image object.
 
 ---
 
@@ -424,7 +424,7 @@ imgdata = GPU.imagedata(data)
 
 #### Returns:
 
-- **imgdata (Peripherals,GPU,objects,imageData):** The created imagedata object.
+- **imgdata ([[GPU/imageData|GPU.imageData-Object]]):** The created imagedata object.
 
 ---
 
@@ -814,7 +814,7 @@ q = GPU.quad(x, y, w, h, sw, sh)
 
 #### Returns:
 
-- **q (Peripherals,GPU,objects,quad):** The created quad
+- **q ([[GPU/quad|GPU.quad-Object]]):** The created quad
 
 ---
 
@@ -899,7 +899,7 @@ imgdata = GPU.screenshot([x], [y], w, h)
 
 #### Returns:
 
-- **imgdata (Peripherals,GPU,objects,imageData):** The created imagedata object.
+- **imgdata ([[GPU/imageData|GPU.imageData-Object]]):** The created imagedata object.
 
 ---
 
@@ -1174,8 +1174,8 @@ end
 
 ## Objects:
 
-- fontData: fontData, modifiable pixel data, not drawable, convert to an font to print with.
-- image: Drawable Image, not modifiable, convert to imageData to modify.
-- imageData: ImageData, modifiable pixel data, not drawable, convert to an image to draw.
-- quad: Quad, a region from an image, used when drawing an image to only draw that section.
-- spriteBatch: Spritebatch, draw multiple parts of an image at once instantly, useful for maps.
+- [[fontData|GPU.fontData-Object]]: fontData, modifiable pixel data, not drawable, convert to an font to print with.
+- [[image|GPU.image-Object]]: Drawable Image, not modifiable, convert to imageData to modify.
+- [[imageData|GPU.imageData-Object]]: ImageData, modifiable pixel data, not drawable, convert to an image to draw.
+- [[quad|GPU.quad-Object]]: Quad, a region from an image, used when drawing an image to only draw that section.
+- [[spriteBatch|GPU.spriteBatch-Object]]: Spritebatch, draw multiple parts of an image at once instantly, useful for maps.

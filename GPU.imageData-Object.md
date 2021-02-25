@@ -32,7 +32,7 @@ enimgdata = imageData:enlarge(scale)
 
 #### Returns:
 
-- **enimgdata (Peripherals,GPU,objects,imageData):** The resulting imagedata.
+- **enimgdata ([[GPU/imageData|GPU.imageData-Object]]):** The resulting imagedata.
 
 ---
 
@@ -109,7 +109,7 @@ img = imageData:image()
 
 #### Returns:
 
-- **img (Peripherals,GPU,objects,image):** The created image object.
+- **img ([[GPU/image|GPU.image-Object]]):** The created image object.
 
 ---
 
@@ -141,7 +141,7 @@ imgdata = imageData:paste(source, [dx], [dy], [sx], [sy], sw, sh)
 
 #### Arguments:
 
-- **source (Peripherals,GPU,objects,imageData):** The source imagedata (To copy from).
+- **source ([[GPU/imageData|GPU.imageData-Object]]):** The source imagedata (To copy from).
 - **dx (number) (Default: `0`):** Destination top-left x position.
 - **dy (number) (Default: `0`):** Destination top-left y position.
 - **sx (number) (Default: `0`):** Source top-left x position.
@@ -151,7 +151,7 @@ imgdata = imageData:paste(source, [dx], [dy], [sx], [sy], sw, sh)
 
 #### Returns:
 
-- **imgdata (Peripherals,GPU,objects,imageData):** The imagedata itself.
+- **imgdata ([[GPU/imageData|GPU.imageData-Object]]):** The imagedata itself.
 
 ---
 
@@ -172,7 +172,7 @@ q = imageData:quad(x, y, width, height)
 
 #### Returns:
 
-- **q (Peripherals,GPU,objects,quad):** The created quad.
+- **q ([[GPU/quad|GPU.quad-Object]]):** The created quad.
 
 ---
 
@@ -194,7 +194,7 @@ imgdata = imageData:setPixel(x, y, color)
 
 #### Returns:
 
-- **imgdata (Peripherals,GPU,objects,imageData):** The imagedata itself.
+- **imgdata ([[GPU/imageData|GPU.imageData-Object]]):** The imagedata itself.
 
 ---
 

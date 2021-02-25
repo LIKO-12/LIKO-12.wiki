@@ -140,10 +140,10 @@ end
 #### Arguments:
 
 - **requestID (number):** The requestID returned by WEB.send().
-- **response (Peripherals,WEB,objects,response):** The content of the response.
+- **response ([[WEB/response|WEB.response-Object]]):** The content of the response.
 
 ---
 
 ## Objects:
 
-- response: The response table returnd when a HTTP response is received.
+- [[response|WEB.response-Object]]: The response table returnd when a HTTP response is received.

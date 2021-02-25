@@ -14,7 +14,7 @@ id = spriteBatch:add(quad, [x], [y], [r], [sx], sy, [ox], [oy], [kx], [ky])
 
 #### Arguments:
 
-- **quad (Peripherals,GPU,objects,quad):** The quad to add.
+- **quad ([[GPU/quad|GPU.quad-Object]]):** The quad to add.
 - **x (number) (Default: `0`):** The x position of the new sprite.
 - **y (number) (Default: `0`):** The y position of the new sprite.
 - **r (number) (Default: `0`):** The rotation of the new sprite.
@@ -43,7 +43,7 @@ sb = spriteBatch:clear()
 
 #### Returns:
 
-- **sb (Peripherals,GPU,objects,spriteBatch):** The spritebatch itself.
+- **sb ([[GPU/spriteBatch|GPU.spriteBatch-Object]]):** The spritebatch itself.
 
 ---
 
@@ -64,11 +64,11 @@ sb = spriteBatch:draw([x], [y], r, [sx], [sy], [quad])
 - **r (number):** The rotation to draw the sprite batch with.
 - **sx (number) (Default: `1`):** The x scale to draw the sprite batch with.
 - **sy (number) (Default: `1`):** The y sacle to draw the sprite batch with.
-- **quad (Peripherals,GPU,objects,quad) (Default: `nil`):** The quad to draw the sprite batch with.
+- **quad ([[GPU/quad|GPU.quad-Object]]) (Default: `nil`):** The quad to draw the sprite batch with.
 
 #### Returns:
 
-- **sb (Peripherals,GPU,objects,spriteBatch):** The spritebatch itself.
+- **sb ([[GPU/spriteBatch|GPU.spriteBatch-Object]]):** The spritebatch itself.
 
 ---
 
@@ -84,7 +84,7 @@ sb = spriteBatch:flush()
 
 #### Returns:
 
-- **sb (Peripherals,GPU,objects,spriteBatch):** The spritebatch itself.
+- **sb ([[GPU/spriteBatch|GPU.spriteBatch-Object]]):** The spritebatch itself.
 
 ---
 
@@ -129,7 +129,7 @@ sb = spriteBatch:set(id, quad, [x], [y], [r], [sx], sy, [ox], [oy], [kx], [ky])
 #### Arguments:
 
 - **id (number):** The index of the sprite to change.
-- **quad (Peripherals,GPU,objects,quad):** The quad to add.
+- **quad ([[GPU/quad|GPU.quad-Object]]):** The quad to add.
 - **x (number) (Default: `0`):** The x position of the new sprite.
 - **y (number) (Default: `0`):** The y position of the new sprite.
 - **r (number) (Default: `0`):** The rotation of the new sprite.
@@ -142,7 +142,7 @@ sb = spriteBatch:set(id, quad, [x], [y], [r], [sx], sy, [ox], [oy], [kx], [ky])
 
 #### Returns:
 
-- **sb (Peripherals,GPU,objects,spriteBatch):** The spritebatch itself.
+- **sb ([[GPU/spriteBatch|GPU.spriteBatch-Object]]):** The spritebatch itself.
 
 ---
 
@@ -162,7 +162,7 @@ sb = spriteBatch:setBufferSize(size)
 
 #### Returns:
 
-- **sb (Peripherals,GPU,objects,spriteBatch):** The spritebatch itself.
+- **sb ([[GPU/spriteBatch|GPU.spriteBatch-Object]]):** The spritebatch itself.
 
 ---
 

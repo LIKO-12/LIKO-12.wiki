@@ -16,7 +16,7 @@ imgdata = image:data()
 
 #### Returns:
 
-- **imgdata (Peripherals,GPU,objects,imageData):** The imagedata object of this image.
+- **imgdata ([[GPU/imageData|GPU.imageData-Object]]):** The imagedata object of this image.
 
 ---
 
@@ -35,7 +35,7 @@ image:draw([x], [y], [r], [sw], [sh], [q])
 - **r (number) (Default: `0`):** The image rotation in radians.
 - **sw (number) (Default: `1`):** The image width scale.
 - **sh (number) (Default: `1`):** The image height scale.
-- **q (Peripherals,GPU,objects,quad) (Default: `nil`):** Optional, A quad to draw the image with, check GPU.quad for more info.
+- **q ([[GPU/quad|GPU.quad-Object]]) (Default: `nil`):** Optional, A quad to draw the image with, check GPU.quad for more info.
 
 ---
 
@@ -70,7 +70,7 @@ q = image:quad(x, y, width, height)
 
 #### Returns:
 
-- **q (Peripherals,GPU,objects,quad):** The created quad.
+- **q ([[GPU/quad|GPU.quad-Object]]):** The created quad.
 
 ---
 
