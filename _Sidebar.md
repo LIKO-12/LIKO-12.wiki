@@ -1,3 +1,5 @@
+[Home](Home)<br>
+
 **All API Functions (WIP)**
 
 * [_draw](_draw) & [_update](_update)
