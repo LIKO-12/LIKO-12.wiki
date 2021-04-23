@@ -11,5 +11,6 @@
 * [circ](circ)
 * [clear](clear)
 * [color](color)
+* [exit](exit)
 * [print](print)
 * [rect](rect)
