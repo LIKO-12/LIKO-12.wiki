@@ -6,7 +6,7 @@ All LIKO-12 games use a palette of 16 colors. The LIKO-12 default palette for al
 
 ### PICO-8
 
-![PICO-8](https://lexaloffle.com/pico-8.php)
+![PICO-8](https://www.lexaloffle.com/gfx/pico-8_palette_020.png)
 
 |Color        |Index|Hex   |
 |:-----------:|:---:|:----:|
