@@ -14,3 +14,4 @@
 * [exit](exit)
 * [print](print)
 * [rect](rect)
+* [Sprite](sprite)
