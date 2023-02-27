@@ -1,17 +1,8 @@
-[Home](Home)<br>
+## @liko-12/game-types
 
-**Platforms (WIP)**
+- [Home](../wiki/Home)
+- [Exports](../wiki/Exports)
 
-* [Palettes](palette)
+### Modules
 
-**All API Functions (WIP)**
-
-* [_draw](_draw) & [_update](_update)
-* [btn](btn) & [btnp](btnp)
-* [circ](circ)
-* [clear](clear)
-* [color](color)
-* [exit](exit)
-* [print](print)
-* [rect](rect)
-* [Sprite](sprite)
+- [Interfaces](../wiki/Interfaces)
